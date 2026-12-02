@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none">
+  <rect x="4" y="4" width="56" height="56" rx="16" fill="#0B0D0F"/>
+  <rect x="4.75" y="4.75" width="54.5" height="54.5" rx="15.25" stroke="#B8F26A" stroke-opacity="0.32" stroke-width="1.5"/>
+  <!-- Minimalist camera body silhouette -->
+  <path d="M23.5 17.5C24.3 16.2 25.6 15.5 27.1 15.5H36.9C38.4 15.5 39.7 16.2 40.5 17.5L42.2 20.5H47C49.8 20.5 52 22.7 52 25.5V43.5C52 46.3 49.8 48.5 47 48.5H17C14.2 48.5 12 46.3 12 43.5V25.5C12 22.7 14.2 20.5 17 20.5H21.8L23.5 17.5Z" fill="#161A1D" stroke="#F4F6F5" stroke-width="2.2" stroke-linejoin="round"/>
+  <!-- Precision lens outer ring -->
+  <circle cx="32" cy="34.5" r="9.2" fill="#0A0C0E" stroke="#B8F26A" stroke-width="2.4"/>
+  <!-- Inner optical glass element -->
+  <circle cx="32" cy="34.5" r="4.2" fill="#B8F26A" fill-opacity="0.22" stroke="#B8F26A" stroke-width="1.4"/>
+  <!-- Specular optical reflection dot -->
+  <circle cx="34.6" cy="31.9" r="1.35" fill="#F4F6F5"/>
+  <!-- Top right subtle flash/sensor indicator -->
+  <circle cx="45.5" cy="25.5" r="1.5" fill="#B8F26A"/>
+</svg>
